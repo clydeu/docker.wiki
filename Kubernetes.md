@@ -1,1 +1,2 @@
 * Using kubernetes in [local machine](https://github.com/clydeu/docker/wiki/K8s-development)
+* Creating and deploying [config files](https://github.com/clydeu/docker/wiki/Creating-and-Deploy-Deployment-and-Service-Configs)
