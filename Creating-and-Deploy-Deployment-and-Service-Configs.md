@@ -1,12 +1,14 @@
 1. Create deployment and service config.
 2. Apply deployment `kubectl create -f .\<deployment>.yml`.
 3. Apply service `kubectl create -f .\<service>.yml`.
+4. Update deployment or service using `kubectl apply -f <file>.yml`.
 
 * Monitoring commands:
   * `kubectl get deployments` - list all deployments
   * `kubectl get svc` - list all services
   * `kubectl get pods` - list all pods
   * `kubectl describe <pod>` - get pod details
+
 **Use the `--all-namespaces` flag to list everything.**
 
 * Deleting commands:
