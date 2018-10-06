@@ -1,3 +1,18 @@
+1. Create deployment and service config.
+2. Apply deployment `kubectl create -f .\<deployment>.yml`.
+3. Apply service `kubectl create -f .\<service>.yml`.
+
+* Monitoring commands:
+  * `kubectl get deployments` - list all deployments
+  * `kubectl get svc` - list all services
+  * `kubectl get pods` - list all pods
+  * `kubectl describe <pod>` - get pod details
+**Use the `--all-namespaces` flag to list everything.**
+
+* Deleting commands:
+  * `kubectl delete deployment <deployment name>`
+  * `kubectl delete svc <service name>`
+
 ## Asp.Net Core Deployment
 ```YAML
 apiVersion: apps/v1
