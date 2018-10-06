@@ -4,3 +4,5 @@
 4. Run `minikube dashboard` to launch _Kubernetes dashboard_.
 5. Apply deployments and services using _kubectl_ commands.
 6. `minikube <service name>` will launch your service.
+
+Note: Follow these [steps](https://medium.com/@JockDaRock/minikube-on-windows-10-with-hyper-v-6ef0f4dc158c) to run minikube side by side with other hyper-v resources like Docker machine.
