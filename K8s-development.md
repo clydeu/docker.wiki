@@ -1,0 +1,6 @@
+1. Install [kubectl](https://chocolatey.org/packages/kubernetes-cli) and [minikube](https://kubernetes-cn.github.io/docs/tasks/tools/install-minikube/).
+2. Run `minikube start` and let it download and install everything.
+3. Make sure all pods have a status _running_ by running `kubectl get pods --all-namespaces`.
+4. Run `minikube dashboard` to launch _Kubernetes dashboard_.
+5. Apply deployments and services using _kubectl_ commands.
+6. `minikube <service name>` will launch your service.
