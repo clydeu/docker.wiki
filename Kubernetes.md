@@ -3,3 +3,4 @@
 * Pull docker images from [private repository](https://github.com/clydeu/docker/wiki/Pull-image-from-private-repository)
 * [Cluster DNS](https://github.com/clydeu/docker/wiki/Kubernetes-Cluster-DNS)
 * [Environment Specific Settings as Secret](https://github.com/clydeu/docker/wiki/Environment-Specific-Settings-as-Secret)
+* Kubectl [commands](https://github.com/clydeu/docker/wiki/Kubectl-commands)
