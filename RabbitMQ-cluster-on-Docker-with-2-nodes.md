@@ -22,5 +22,13 @@
 
 `docker exec rabbitname1 rabbitmqctl set_policy ha-all "*" '{"ha-mode":"all","ha-sync-mode":"automatic"}' --apply-to queues`
 
+### Commands for monitoring
+
+`rabbitmqctl status` - check if Rabbit is running.
+
+`rabbitmqctl cluster_status` - check if cluster has been successful.
+
+* Log on to the management ui also.
+
 ## Reference
 * [RabbitMQ cluestering using docker](https://blogmilind.wordpress.com/2016/03/04/rabbitmq-clustering-using-docker/)
