@@ -18,7 +18,7 @@
 * Mounting the config file from /home/ec2-user/rabbitmq to /etc/rabbitmq (which is where RabbitMQ looks for config file by default)
 * Adding the rabbit2 host entry in /etc/host through docker add-host command.
 
-### Queue mirroring can be done by:
+### [Queue mirroring](https://www.rabbitmq.com/ha.html) can be done by:
 
 `docker exec rabbitname1 rabbitmqctl set_policy ha-all "*" '{"ha-mode":"all","ha-sync-mode":"automatic"}' --apply-to queues`
 
