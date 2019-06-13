@@ -1,4 +1,7 @@
-### Explore docker image contents
+### Execute bash into Docker container
+`docker exec -i -t <container name/id> /bin/bash`
+
+### Explore Docker image contents
 
 `docker run -it <image name> sh`
 
