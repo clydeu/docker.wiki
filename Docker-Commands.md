@@ -9,6 +9,9 @@ Pre-requisite:
 
 `docker container run -d -it --name <container name> -p <host port>:<container port> --mount type=bind,source="<host directory>",target=<target directory> <image name>`
 
+When using **Windows**, make sure host directory path has **forward slash** instead of back slash.
+e.g. **D:/path/to/mount/directory**
+
 ### Create docker containter
 
 `docker container run -d -it --name <container name> -p <host port>:<container port> <image name>`
