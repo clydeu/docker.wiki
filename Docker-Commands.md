@@ -1,4 +1,22 @@
+### Build image
+
+`docker build -t <name>:<tag> .`
+
+### Mount directory to container
+
+Pre-requisite:
+* Make sure host drive is shared by going to docker settings -> Shared drives
+
+`docker container run -d -it --name <container name> -p <host port>:<container port> <image name> **--mount type=bind,source="<host directory>",target=<target directory>`
+
+### Create docker containter
+
+`docker container run -d -it --name <container name> -p <host port>:<container port> <image name>`
+
+**Use _-P_ flag to automatically map the ports**
+
 ### Execute bash into Docker container
+
 `docker exec -i -t <container name/id> /bin/bash`
 
 ### Explore Docker image contents
